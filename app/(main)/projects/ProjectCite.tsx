@@ -7,6 +7,7 @@ import {
   FaXTwitter,
   FaPhp,
 } from "react-icons/fa6";
+import Link from "next/link";
 
 import {
   SiTailwindcss,
@@ -37,6 +38,7 @@ interface stackProp {
 interface projectProp {
   id: number;
   name: string;
+  slug: string;
   href: string;
   Img: string;
   body: string;
@@ -51,7 +53,7 @@ const ProjectCite = ({ project }: projectType) => {
   const description = project.body;
 
   return (
-    <a href={project.href} target="_blank">
+    <Link href={`/projects/${project.slug}`}>
       <div className="grid grid-rows-5 gap-2 overflow-hidden">
         <div className="row-span-3 rounded-lg relative overflow-hidden">
           <div className="h-full w-full absolute lg:bg-black/10 lg:dark:bg-black/30 lg:hover:bg-transparent duration-300 ease-in-out z-10" />
@@ -94,7 +96,7 @@ const ProjectCite = ({ project }: projectType) => {
           </div>
         </div>
       </div>
-    </a>
+    </Link>
   );
 };
 

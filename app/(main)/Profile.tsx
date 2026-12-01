@@ -30,7 +30,7 @@ const Profile = () => {
     {
       id: 0,
       name: "Imokhai Nathan",
-      role: "Software Engineer",
+      role: "Software Developer",
       Img: "/assets/Img/My-profile.jpg",
     },
   ];
