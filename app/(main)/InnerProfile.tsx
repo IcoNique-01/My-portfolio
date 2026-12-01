@@ -1,5 +1,3 @@
-"use client";
-
 import { Mail, Calendar, Phone, Locate } from "lucide-react";
 
 interface myDetsPro {

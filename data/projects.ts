@@ -6,6 +6,9 @@ export const projects = [
     href: "https://transaction-logging-app.netlify.app/auth",
     Img: "/assets/Img/TLADC.png",
     body: "An enterprise operations platform for tracking and logging courier and document transactions.",
+    description: "",
+    case_study: "",
+    challenges: "",
     stack: [
       { id: 0, name: "Next.Js", icon: "SiNextdotjs", status: true },
       { id: 1, name: "TypeScript", icon: "SiTypescript", status: true },
@@ -25,6 +28,9 @@ export const projects = [
     href: "https://growintechhq.netlify.app",
     Img: "/assets/Img/GITpic.png",
     body: "A community platform designed to support developers in learning and building tech careers.",
+    description: "",
+    case_study: "",
+    challenges: "",
     stack: [
       { id: 0, name: "Next.Js", icon: "SiNextdotjs", status: false },
       { id: 1, name: "TypeScript", icon: "SiTypescript", status: false },
@@ -44,6 +50,9 @@ export const projects = [
     href: "https://campaign-grid.netlify.app/",
     Img: "/assets/Img/CGpic.png",
     body: "A landing page for managing outreach campaigns",
+    description: "",
+    case_study: "",
+    challenges: "",
     stack: [
       { id: 0, name: "Next.Js", icon: "SiNextdotjs", status: false },
       { id: 1, name: "TypeScript", icon: "SiTypescript", status: false },
@@ -63,6 +72,9 @@ export const projects = [
     href: "https://hopehorizongit.netlify.app/",
     Img: "/assets/Img/Safestepspic.png",
     body: "An outreach platform delivering community welfare resources and initiative tracking.",
+    description: "",
+    case_study: "",
+    challenges: "",
     stack: [
       { id: 0, name: "Next.Js", icon: "SiNextdotjs", status: false },
       { id: 1, name: "TypeScript", icon: "SiTypescript", status: false },
@@ -82,6 +94,9 @@ export const projects = [
     href: "https://cosmeticskincare.netlify.app/",
     Img: "/assets/Img/Cosmeticpic.png",
     body: "A responsive e-commerce landing page crafted for a luxury beauty brand.",
+    description: "",
+    case_study: "",
+    challenges: "",
     stack: [
       { id: 0, name: "Next.Js", icon: "SiNextdotjs", status: false },
       { id: 1, name: "TypeScript", icon: "SiTypescript", status: false },

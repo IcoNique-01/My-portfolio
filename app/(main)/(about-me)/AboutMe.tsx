@@ -54,6 +54,12 @@ const AboutMe = () => {
       body: "Crafting visually appealing digital assets, layout structures, and graphic elements for modern web platforms.",
       icon: "Palette",
     },
+    {
+      id: 5,
+      title: "Product Testing",
+      body: "Evaluating digital products through functional testing, usability checks, and identifying issues to ensure a reliable and seamless user experience.",
+      icon: "ClipboardCheck",
+    },
   ];
   return (
     <section className="w-full flex flex-col items-center gap-6">

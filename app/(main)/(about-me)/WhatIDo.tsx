@@ -1,6 +1,13 @@
 "use client";
 
-import { Code, Server, Layers3, Plug, Palette } from "lucide-react";
+import {
+  Code,
+  Server,
+  Layers3,
+  Plug,
+  Palette,
+  ClipboardCheck,
+} from "lucide-react";
 import { useInView, motion, useAnimation } from "framer-motion";
 import { useRef, useState, useEffect } from "react";
 
@@ -21,11 +28,12 @@ const sideIcon: Record<string, React.ComponentType<any>> = {
   Layers3,
   Plug,
   Palette,
+  ClipboardCheck,
 };
 
 const WhatIDo = ({ wid }: WID) => {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, amount: 0.2 });
+  const isInView = useInView(ref, { once: true, amount: 0.1 });
   const control = useAnimation();
   const [cols, setCols] = useState(1);
   const IconComponent = sideIcon[wid.icon];

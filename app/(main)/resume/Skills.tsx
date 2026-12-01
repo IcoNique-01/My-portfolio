@@ -57,14 +57,14 @@ const Skills = ({ skillset }: miniProp) => {
 
   const grade =
     skillset.mastery >= 75 && skillset.mastery <= 100
-      ? "Excellent"
+      ? "Expert"
       : skillset.mastery >= 60 && skillset.mastery < 75
-        ? "Good"
+        ? "Proficient"
         : skillset.mastery >= 50 && skillset.mastery < 60
-          ? "Average"
+          ? "Intermediate"
           : skillset.mastery >= 35 && skillset.mastery < 50
-            ? "Fair"
-            : "Poor";
+            ? "Familiar"
+            : "Learning";
 
   useEffect(() => {
     if (isInView) {

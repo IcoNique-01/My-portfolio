@@ -11,7 +11,6 @@ export function generateStaticParams() {
   }));
 }
 
-
 const DynamicPage = async ({ params }: PageProps) => {
   const { slug } = await params;
 
@@ -22,12 +21,12 @@ const DynamicPage = async ({ params }: PageProps) => {
   }
 
   return (
-    <main>
-      <h1>{project.name}</h1>
-
+    <main className=" space-y-2">
+      <h1 className="text-3xl uppercase font-extrabold tracking-wider text-blue-700 dark:text-blue-200">
+        {project.name}
+      </h1>
       <p>{project.body}</p>
-
-      <a href={project.href} target="_blank" rel="noopener noreferrer">
+      <a href={project.href} target="_blank" rel="noopener noreferrer" className=" text-blue-700 dark:text-blue-200 cursor-pointer">
         Visit Project
       </a>
     </main>
