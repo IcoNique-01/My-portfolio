@@ -42,6 +42,9 @@ interface projectProp {
   href: string;
   Img: string;
   body: string;
+  description: string[];
+  case_study: string[];
+  challenges: string[];
   stack: stackProp[];
 }
 
@@ -69,7 +72,11 @@ const ProjectCite = ({ project }: projectType) => {
               {project.name}
             </p>
             <p className="text-sm sm:text-base text-neutral-500 dark:text-neutral-200/80">
-              {description}
+              {description.length > 80 ? (
+                <span>{description.slice(0, 80) + "..."}</span>
+              ) : (
+                <span>{description}</span>
+              )}
             </p>
           </div>
           <div className="w-full flex items-start">

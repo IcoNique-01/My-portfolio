@@ -3,6 +3,7 @@ import { DownloadIcon } from "lucide-react";
 import InnerProfile from "./InnerProfile";
 import { FaWhatsapp, FaInstagram, FaXTwitter } from "react-icons/fa6";
 import { FaGithub } from "react-icons/fa";
+import Link from "next/link";
 
 interface prop {
   id: number;
@@ -14,8 +15,8 @@ interface prop {
 const Profile = () => {
   const downloadCV = () => {
     const link = document.createElement("a");
-    link.href = "/assets/Docs/IMOKHAI_NATHAN_CV.pdf";
-    link.download = "IMOKHAI_NATHAN_CV.pdf";
+    link.href = "/assets/Docs/Imokhai_Nathan_CV_Software_Engineer.pdf";
+    link.download = "Imokhai_Nathan_CV_Software_Engineer.pdf";
     link.click();
   };
 
@@ -31,7 +32,7 @@ const Profile = () => {
       id: 0,
       name: "Imokhai Nathan",
       role: "Software Developer",
-      Img: "/assets/Img/My-profile.jpg",
+      Img: "/assets/Img/my_profile_4.png",
     },
   ];
 
@@ -90,13 +91,16 @@ const Profile = () => {
       <div className="w-full">
         {myInfo.map((Info: prop) => (
           <div className="flex flex-col items-center gap-2.5" key={Info.id}>
-            <div className="w-36 h-36 border-2 border-blue-600 dark:border-indigo-800/30 rounded-3xl overflow-hidden flex justify-center shadow-md items-center">
+            <Link
+              href="/"
+              className="w-36 h-36 border-2 border-blue-600 dark:border-indigo-800/30 rounded-3xl overflow-hidden flex justify-center shadow-md items-center"
+            >
               <img
                 src={Info.Img}
                 alt="Profile"
                 className="w-full h-full object-cover object-center"
               />
-            </div>
+            </Link>
             <h2 className="font-bold uppercase tracking-wide flex flex-col items-center gap-0.5">
               {Info.name}
               <span className="text-neutral-500 dark:text-neutral-200/80 font-normal text-xs italic">

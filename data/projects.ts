@@ -1,14 +1,63 @@
-export const projects = [
+export interface StackProp {
+  id: number;
+  name: string;
+  icon: string;
+  status: boolean;
+}
+
+export interface ProjectProp {
+  id: number;
+  name: string;
+  slug: string;
+  href: string;
+  Img: string;
+  body: string;
+  description: string[];
+  case_study: string[];
+  challenges: string[];
+  stack: StackProp[];
+}
+
+export const projects: ProjectProp[] = [
   {
     id: 4,
     name: "ApexLog Operation Hub",
     slug: "apexlog-operation-hub",
     href: "https://transaction-logging-app.netlify.app/auth",
     Img: "/assets/Img/TLADC.png",
-    body: "An enterprise operations platform for tracking and logging courier and document transactions.",
-    description: "",
-    case_study: "",
-    challenges: "",
+
+    body: "A web-based transaction logging application developed to digitize courier and document service records, replacing conventional paper-based record keeping with a centralized database-driven system.",
+
+    description: [
+      `ApexLog Operation Hub is a web-based transaction logging application developed as an academic project to digitize courier and document service records. It provides a centralized alternative to traditional paper-based record keeping, allowing staff to record transactions electronically and store them in a MySQL database.`,
+
+      `The application supports basic transaction management, including creating, viewing, searching, and filtering records. It was built with Next.js, TypeScript, and Tailwind CSS on the frontend, with PHP handling backend operations and MySQL providing persistent data storage. It uses a single-tenant dashboard and does not support record deletion or advanced administrative features.`,
+
+      `This project introduced me to full-stack development and gave me practical experience combining frontend technologies with backend logic and relational database management. It also strengthened my understanding of API communication and how to translate everyday business problems into functional software solutions.`,
+    ],
+
+    case_study: [
+      `Developed ApexLog to replace paper-based courier and document transaction records with a simple digital record-keeping system.`,
+
+      `Focused on essential CRUD operations, allowing staff to create, view, search, and filter transaction records.`,
+
+      `Built as an academic project, it introduced me to combining Next.js, TypeScript, PHP, and MySQL in one application.`,
+
+      `The project strengthened my understanding of frontend-backend communication, database operations, and full-stack development.`,
+    ],
+
+    challenges: [
+      "Learning Next.js and TypeScript while applying them to a complete application. This required understanding the framework's conventions and adapting to a more structured approach to frontend development.",
+
+      "Integrating a Next.js frontend with a PHP backend. Working across two different technologies introduced me to handling requests, exchanging data, and connecting frontend interactions to backend operations.",
+
+      "Working with MySQL for persistent data storage. This was my introduction to managing application records through a relational database.",
+
+      "Implementing search and filtering functionality. I had to connect the frontend controls to the underlying data retrieval process to make locating existing transaction records easier.",
+
+      "Implementing authentication and understanding application security. The initial implementation lacked centralized Next.js route protection, which later helped me recognize the importance of stronger authentication architecture and server-side access control.",
+    ],
+
     stack: [
       { id: 0, name: "Next.Js", icon: "SiNextdotjs", status: true },
       { id: 1, name: "TypeScript", icon: "SiTypescript", status: true },
@@ -28,9 +77,9 @@ export const projects = [
     href: "https://growintechhq.netlify.app",
     Img: "/assets/Img/GITpic.png",
     body: "A community platform designed to support developers in learning and building tech careers.",
-    description: "",
-    case_study: "",
-    challenges: "",
+    description: [""],
+    case_study: [""],
+    challenges: [""],
     stack: [
       { id: 0, name: "Next.Js", icon: "SiNextdotjs", status: false },
       { id: 1, name: "TypeScript", icon: "SiTypescript", status: false },
@@ -50,9 +99,9 @@ export const projects = [
     href: "https://campaign-grid.netlify.app/",
     Img: "/assets/Img/CGpic.png",
     body: "A landing page for managing outreach campaigns",
-    description: "",
-    case_study: "",
-    challenges: "",
+    description: [""],
+    case_study: [""],
+    challenges: [""],
     stack: [
       { id: 0, name: "Next.Js", icon: "SiNextdotjs", status: false },
       { id: 1, name: "TypeScript", icon: "SiTypescript", status: false },
@@ -72,9 +121,9 @@ export const projects = [
     href: "https://hopehorizongit.netlify.app/",
     Img: "/assets/Img/Safestepspic.png",
     body: "An outreach platform delivering community welfare resources and initiative tracking.",
-    description: "",
-    case_study: "",
-    challenges: "",
+    description: [""],
+    case_study: [""],
+    challenges: [""],
     stack: [
       { id: 0, name: "Next.Js", icon: "SiNextdotjs", status: false },
       { id: 1, name: "TypeScript", icon: "SiTypescript", status: false },
@@ -94,9 +143,9 @@ export const projects = [
     href: "https://cosmeticskincare.netlify.app/",
     Img: "/assets/Img/Cosmeticpic.png",
     body: "A responsive e-commerce landing page crafted for a luxury beauty brand.",
-    description: "",
-    case_study: "",
-    challenges: "",
+    description: [""],
+    case_study: [""],
+    challenges: [""],
     stack: [
       { id: 0, name: "Next.Js", icon: "SiNextdotjs", status: false },
       { id: 1, name: "TypeScript", icon: "SiTypescript", status: false },
