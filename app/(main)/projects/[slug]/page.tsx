@@ -1,5 +1,7 @@
 import { projects } from "@/data/projects";
 import { notFound } from "next/navigation";
+import { ArrowLeft, ArrowRight } from "lucide-react";
+import Link from "next/link";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -23,9 +25,17 @@ const DynamicPage = async ({ params }: PageProps) => {
   return (
     <main className=" space-y-4">
       <div className="flex flex-col items-start gap-1">
-        <h1 className="text-3xl uppercase font-extrabold tracking-wider text-blue-700 dark:text-blue-200">
-          {project.name}
-        </h1>
+        <div className="flex flex-col sm:flex-row md:flex-col lg:flex-row sm:items-center md:items-start lg:items-center justify-between w-full">
+          <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl uppercase font-extrabold tracking-wider text-blue-700 dark:text-blue-200">
+            {project.name}
+          </h1>
+          <Link
+            href="/projects"
+            className="text-blue-700 dark:text-blue-200 cursor-pointer flex items-center gap-2 shrink-0"
+          >
+            <ArrowLeft className="w-4 h-4" /> Go Back
+          </Link>
+        </div>
         <span className="text-sm italic text-neutral-400">{project.body}</span>
       </div>
       <div className="flex flex-col gap-2">
@@ -34,7 +44,7 @@ const DynamicPage = async ({ params }: PageProps) => {
         ))}
       </div>
       <div>
-        <h3 className="text-xl tracking-wider text-blue-700 dark:text-blue-200">
+        <h3 className="text-lg sm:text-xl tracking-wider text-blue-700 dark:text-blue-200">
           Case Study
         </h3>
         <ol className="list-[lower-roman] list-inside space-y-2">
@@ -44,7 +54,7 @@ const DynamicPage = async ({ params }: PageProps) => {
         </ol>
       </div>
       <div>
-        <h3 className="text-xl tracking-wider text-blue-700 dark:text-blue-200">
+        <h3 className="text-lg sm:text-xl tracking-wider text-blue-700 dark:text-blue-200">
           Challenges
         </h3>
         <ol className="list-[lower-alpha] list-inside space-y-2">
@@ -54,18 +64,27 @@ const DynamicPage = async ({ params }: PageProps) => {
         </ol>
       </div>
       <div>
-        <h3 className="text-xl tracking-wider text-blue-700 dark:text-blue-200">
+        <h3 className="text-lg sm:text-xl mb-2 tracking-wider text-blue-700 dark:text-blue-200">
           Images
         </h3>
-        <div className=" grid grid-cols-2 w-full gap-3"></div>
+        <div className=" grid lg:grid-cols-2 w-full gap-4">
+          {project.other_imgs.map((image, i) => (
+            <div
+              key={i}
+              className="w-full flex items-center justify-center overflow-hidden rounded-xl h-36 sm:h-56 lg:h-52"
+            >
+              <img src={image} alt="image" className="w-full h-full " />
+            </div>
+          ))}
+        </div>
       </div>
       <a
         href={project.href}
         target="_blank"
         rel="noopener noreferrer"
-        className=" text-blue-700 dark:text-blue-200 cursor-pointer"
+        className=" rounded-xl text-blue-700 dark:text-blue-200 bg-indigo-200/50 dark:bg-indigo-800/30 hover:bg-indigo-300/60 dark:hover:bg-indigo-500/30 duration-300 ease-in-out px-6 py-1 cursor-pointer flex items-center w-fit gap-2 hover:gap-4 "
       >
-        Visit Project
+        Visit Live Demo <ArrowRight className="w-4 h-4" />
       </a>
     </main>
   );
