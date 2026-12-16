@@ -81,11 +81,46 @@ export const projects: ProjectProp[] = [
     href: "https://growintechhq.netlify.app",
     Img: "/assets/Img/GITpic.png",
     live_demo: true,
-    body: "A community platform designed to support developers in learning and building tech careers.",
-    description: [""],
-    case_study: [""],
-    challenges: [""],
-    other_imgs: [""],
+
+    body: "The first version of Grow In Tech's community website, built with React and Tailwind CSS to introduce visitors to its training programs, services, and mission.",
+
+    description: [
+      `The original Grow In Tech website was developed as a community platform to introduce visitors to the organization, its technology training programs, and the services it offers. The homepage features a hero section, course categories covering Data Analysis, Web Development, Cybersecurity, and UI/UX Design, alongside sections highlighting the organization's story, vision, mission, and services.`,
+
+      `The website consists of three developed pages: Home, About Us, and Contact Us. It also includes interactive components such as an FAQ accordion, responsive navigation with a mobile menu, and a contact form that directs submitted messages to WhatsApp. Additional navigation links were created for sections such as Courses and Services, although their corresponding pages were not developed in this version. The Explore Courses and Join Community buttons were included as visual call-to-action elements but were not connected to functional destinations.`,
+
+      `Built with React and Tailwind CSS, this project marked my transition from vanilla JavaScript to component-based frontend development. It introduced me to JSX, reusable components, props, state management, and React hooks while giving me practical experience building responsive interfaces and interactive user experiences.`,
+    ],
+
+    case_study: [
+      `Developed the original Grow In Tech website to introduce the organization, its training programs, and technology-related services.`,
+
+      `Built three pages: Home, About Us, and Contact Us, with additional navigation links for other sections of the website.`,
+
+      `Implemented interactive FAQ functionality, responsive navigation, and a contact form integrated with WhatsApp.`,
+
+      `Served as my introduction to React and Tailwind CSS, providing practical experience with component-based development and modern frontend workflows.`,
+    ],
+
+    challenges: [
+      "Transitioning from vanilla JavaScript to React's component-based approach. Concepts such as JSX, components, props, state, and destructuring initially felt unnecessarily complicated compared to directly manipulating the DOM with vanilla JavaScript.",
+
+      "Understanding React's state management and hooks. Learning how state changes trigger interface updates required a different way of thinking about how interactive applications should work.",
+
+      "Learning to structure applications using reusable components. Breaking the homepage into smaller, independent sections rather than building everything in a single component was an important shift in my development approach.",
+
+      "Implementing interactive features such as the FAQ accordion and responsive navigation using React. These features helped me gain a better understanding of component state, event handling, and reusable UI logic.",
+
+      "Adapting to Tailwind CSS and its utility-first styling approach. Although relatively easier to grasp than React, building responsive layouts with utility classes still required some adjustment.",
+    ],
+
+    other_imgs: [
+      "/assets/Img/grow_in_tech/grow_in_tech_1.png",
+      "/assets/Img/grow_in_tech/grow_in_tech_2.png",
+      "/assets/Img/grow_in_tech/grow_in_tech_3.png",
+      "/assets/Img/grow_in_tech/grow_in_tech_4.png",
+    ],
+
     stack: [
       { id: 0, name: "Next.Js", icon: "SiNextdotjs", status: false },
       { id: 1, name: "TypeScript", icon: "SiTypescript", status: false },
