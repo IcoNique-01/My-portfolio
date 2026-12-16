@@ -44,8 +44,8 @@ const DynamicPage = async ({ params }: PageProps) => {
 
   return (
     <main className=" space-y-4">
-      <div className="flex flex-col items-start gap-1">
-        <div className="flex flex-col sm:flex-row md:flex-col lg:flex-row sm:items-center md:items-start lg:items-center justify-between w-full">
+      <div className="flex flex-col items-start gap-1.5">
+        <div className="flex flex-wrap items-center justify-between w-full">
           <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl uppercase font-extrabold tracking-wider text-blue-700 dark:text-blue-200">
             {project.name}
           </h1>
@@ -114,19 +114,26 @@ const DynamicPage = async ({ params }: PageProps) => {
               key={i}
               className="w-full flex items-center justify-center overflow-hidden rounded-xl h-36 sm:h-56 lg:h-52"
             >
-              <img src={image} alt="image" className="w-full h-full " />
+              <img
+                src={image}
+                loading="lazy"
+                alt="image"
+                className="w-full h-full "
+              />
             </div>
           ))}
         </div>
       </div>
-      <a
-        href={project.href}
-        target="_blank"
-        rel="noopener noreferrer"
-        className=" rounded-xl text-blue-700 dark:text-blue-200 bg-indigo-200/50 dark:bg-indigo-800/30 hover:bg-indigo-300/60 dark:hover:bg-indigo-500/30 duration-300 ease-in-out px-6 py-1 cursor-pointer flex items-center w-fit gap-2 hover:gap-4 "
-      >
-        Visit Live Demo <ArrowRight className="w-4 h-4" />
-      </a>
+      {project.live_demo && (
+        <a
+          href={project.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          className=" rounded-xl text-blue-700 dark:text-blue-200 bg-indigo-200/50 dark:bg-indigo-800/30 hover:bg-indigo-300/60 dark:hover:bg-indigo-500/30 duration-300 ease-in-out px-6 py-1 cursor-pointer flex items-center w-fit gap-2 hover:gap-4 "
+        >
+          Visit Live Demo <ArrowRight className="w-4 h-4" />
+        </a>
+      )}
     </main>
   );
 };

@@ -12,6 +12,7 @@ export interface ProjectProp {
   href: string;
   Img: string;
   body: string;
+  live_demo: boolean;
   description: string[];
   case_study: string[];
   challenges: string[];
@@ -26,6 +27,7 @@ export const projects: ProjectProp[] = [
     slug: "apexlog-operation-hub",
     href: "https://transaction-logging-app.netlify.app/auth",
     Img: "/assets/Img/TLADC.png",
+    live_demo: true,
     body: "A web-based transaction logging application developed to digitize courier and document service records, replacing conventional paper-based record keeping with a centralized database-driven system.",
     description: [
       `ApexLog Operation Hub is a web-based transaction logging application developed as an academic project to digitize courier and document service records. It provides a centralized alternative to traditional paper-based record keeping, allowing staff to record transactions electronically and store them in a MySQL database.`,
@@ -78,6 +80,7 @@ export const projects: ProjectProp[] = [
     slug: "grow-in-tech",
     href: "https://growintechhq.netlify.app",
     Img: "/assets/Img/GITpic.png",
+    live_demo: true,
     body: "A community platform designed to support developers in learning and building tech careers.",
     description: [""],
     case_study: [""],
@@ -101,6 +104,7 @@ export const projects: ProjectProp[] = [
     slug: "campaign-grid",
     href: "https://campaign-grid.netlify.app/",
     Img: "/assets/Img/CGpic.png",
+    live_demo: true,
     body: "A landing page for managing outreach campaigns",
     description: [""],
     case_study: [""],
@@ -124,6 +128,7 @@ export const projects: ProjectProp[] = [
     slug: "hope-horizon",
     href: "https://hopehorizongit.netlify.app/",
     Img: "/assets/Img/Safestepspic.png",
+    live_demo: false,
     body: "An outreach platform delivering community welfare resources and initiative tracking.",
     description: [""],
     case_study: [""],
@@ -147,6 +152,7 @@ export const projects: ProjectProp[] = [
     slug: "universe-cosmetic-and-beauty-skincare",
     href: "https://cosmeticskincare.netlify.app/",
     Img: "/assets/Img/Cosmeticpic.png",
+    live_demo: false,
     body: "A responsive e-commerce landing page crafted for a luxury beauty brand.",
     description: [""],
     case_study: [""],
