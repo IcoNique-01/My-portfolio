@@ -3,8 +3,6 @@ import {
   FaCss3Alt,
   FaJs,
   FaReact,
-  FaInstagram,
-  FaXTwitter,
   FaPhp,
 } from "react-icons/fa6";
 import Link from "next/link";
