@@ -12,9 +12,11 @@ export interface ProjectProp {
   href: string;
   Img: string;
   body: string;
+  live_demo: boolean;
   description: string[];
   case_study: string[];
   challenges: string[];
+  other_imgs: string[];
   stack: StackProp[];
 }
 
@@ -25,9 +27,8 @@ export const projects: ProjectProp[] = [
     slug: "apexlog-operation-hub",
     href: "https://transaction-logging-app.netlify.app/auth",
     Img: "/assets/Img/TLADC.png",
-
+    live_demo: true,
     body: "A web-based transaction logging application developed to digitize courier and document service records, replacing conventional paper-based record keeping with a centralized database-driven system.",
-
     description: [
       `ApexLog Operation Hub is a web-based transaction logging application developed as an academic project to digitize courier and document service records. It provides a centralized alternative to traditional paper-based record keeping, allowing staff to record transactions electronically and store them in a MySQL database.`,
 
@@ -35,7 +36,6 @@ export const projects: ProjectProp[] = [
 
       `This project introduced me to full-stack development and gave me practical experience combining frontend technologies with backend logic and relational database management. It also strengthened my understanding of API communication and how to translate everyday business problems into functional software solutions.`,
     ],
-
     case_study: [
       `Developed ApexLog to replace paper-based courier and document transaction records with a simple digital record-keeping system.`,
 
@@ -45,7 +45,6 @@ export const projects: ProjectProp[] = [
 
       `The project strengthened my understanding of frontend-backend communication, database operations, and full-stack development.`,
     ],
-
     challenges: [
       "Learning Next.js and TypeScript while applying them to a complete application. This required understanding the framework's conventions and adapting to a more structured approach to frontend development.",
 
@@ -57,7 +56,12 @@ export const projects: ProjectProp[] = [
 
       "Implementing authentication and understanding application security. The initial implementation lacked centralized Next.js route protection, which later helped me recognize the importance of stronger authentication architecture and server-side access control.",
     ],
-
+    other_imgs: [
+      "/assets/Img/apexlog/apexlog_img_1.png",
+      "/assets/Img/apexlog/apexlog_img_2.png",
+      "/assets/Img/apexlog/apexlog_img_3.png",
+      "/assets/Img/apexlog/apexlog_img_4.png",
+    ],
     stack: [
       { id: 0, name: "Next.Js", icon: "SiNextdotjs", status: true },
       { id: 1, name: "TypeScript", icon: "SiTypescript", status: true },
@@ -76,10 +80,12 @@ export const projects: ProjectProp[] = [
     slug: "grow-in-tech",
     href: "https://growintechhq.netlify.app",
     Img: "/assets/Img/GITpic.png",
+    live_demo: true,
     body: "A community platform designed to support developers in learning and building tech careers.",
     description: [""],
     case_study: [""],
     challenges: [""],
+    other_imgs: [""],
     stack: [
       { id: 0, name: "Next.Js", icon: "SiNextdotjs", status: false },
       { id: 1, name: "TypeScript", icon: "SiTypescript", status: false },
@@ -98,10 +104,12 @@ export const projects: ProjectProp[] = [
     slug: "campaign-grid",
     href: "https://campaign-grid.netlify.app/",
     Img: "/assets/Img/CGpic.png",
+    live_demo: true,
     body: "A landing page for managing outreach campaigns",
     description: [""],
     case_study: [""],
     challenges: [""],
+    other_imgs: [""],
     stack: [
       { id: 0, name: "Next.Js", icon: "SiNextdotjs", status: false },
       { id: 1, name: "TypeScript", icon: "SiTypescript", status: false },
@@ -120,10 +128,12 @@ export const projects: ProjectProp[] = [
     slug: "hope-horizon",
     href: "https://hopehorizongit.netlify.app/",
     Img: "/assets/Img/Safestepspic.png",
+    live_demo: false,
     body: "An outreach platform delivering community welfare resources and initiative tracking.",
     description: [""],
     case_study: [""],
     challenges: [""],
+    other_imgs: [""],
     stack: [
       { id: 0, name: "Next.Js", icon: "SiNextdotjs", status: false },
       { id: 1, name: "TypeScript", icon: "SiTypescript", status: false },
@@ -142,10 +152,12 @@ export const projects: ProjectProp[] = [
     slug: "universe-cosmetic-and-beauty-skincare",
     href: "https://cosmeticskincare.netlify.app/",
     Img: "/assets/Img/Cosmeticpic.png",
+    live_demo: false,
     body: "A responsive e-commerce landing page crafted for a luxury beauty brand.",
     description: [""],
     case_study: [""],
     challenges: [""],
+    other_imgs: [""],
     stack: [
       { id: 0, name: "Next.Js", icon: "SiNextdotjs", status: false },
       { id: 1, name: "TypeScript", icon: "SiTypescript", status: false },
