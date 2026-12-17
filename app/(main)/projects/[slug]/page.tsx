@@ -99,7 +99,7 @@ const DynamicPage = async ({ params }: PageProps) => {
           Challenges
         </h3>
         <ol className="list-[lower-alpha] list-inside space-y-2">
-          {project.case_study.map((item, i) => (
+          {project.challenges.map((item, i) => (
             <li key={i}>{item}</li>
           ))}
         </ol>
