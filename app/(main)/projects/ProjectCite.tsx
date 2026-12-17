@@ -1,10 +1,4 @@
-import {
-  FaHtml5,
-  FaCss3Alt,
-  FaJs,
-  FaReact,
-  FaPhp,
-} from "react-icons/fa6";
+import { FaHtml5, FaCss3Alt, FaJs, FaReact, FaPhp } from "react-icons/fa6";
 import Link from "next/link";
 
 import {
@@ -12,6 +6,7 @@ import {
   SiTypescript,
   SiNextdotjs,
   SiMysql,
+  SiLaravel,
 } from "react-icons/si";
 
 const fullIcon: Record<string, React.ComponentType<any>> = {
@@ -24,6 +19,7 @@ const fullIcon: Record<string, React.ComponentType<any>> = {
   FaJs,
   FaCss3Alt,
   FaHtml5,
+  SiLaravel,
 };
 
 interface stackProp {
