@@ -101,10 +101,10 @@ const Profile = () => {
                 className="w-full h-full object-cover object-center"
               />
             </Link>
-            <h2 className="font-bold uppercase tracking-wide flex flex-col items-center gap-0.5">
-              {Info.name}
+            <h2 className="font-bold tracking-wide flex flex-col items-center gap-0.5">
+              <span className=" uppercase">{Info.name}</span>
               <span className="text-neutral-500 dark:text-neutral-200/80 font-normal text-xs italic">
-                @IcoNique_02
+                @IcoNique-01
               </span>
             </h2>
             <p className="py-1 px-3.5 text-blue-700 dark:text-blue-200 bg-indigo-200/50 dark:bg-indigo-800/30 rounded-lg text-sm">

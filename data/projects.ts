@@ -81,11 +81,46 @@ export const projects: ProjectProp[] = [
     href: "https://growintechhq.netlify.app",
     Img: "/assets/Img/GITpic.png",
     live_demo: true,
-    body: "A community platform designed to support developers in learning and building tech careers.",
-    description: [""],
-    case_study: [""],
-    challenges: [""],
-    other_imgs: [""],
+
+    body: "The first version of Grow In Tech's community website, built with React and Tailwind CSS to introduce visitors to its training programs, services, and mission.",
+
+    description: [
+      `The original Grow In Tech website was developed as a community platform to introduce visitors to the organization, its technology training programs, and the services it offers. The homepage features a hero section, course categories covering Data Analysis, Web Development, Cybersecurity, and UI/UX Design, alongside sections highlighting the organization's story, vision, mission, and services.`,
+
+      `The website consists of three developed pages: Home, About Us, and Contact Us. It also includes interactive components such as an FAQ accordion, responsive navigation with a mobile menu, and a contact form that directs submitted messages to WhatsApp. Additional navigation links were created for sections such as Courses and Services, although their corresponding pages were not developed in this version. The Explore Courses and Join Community buttons were included as visual call-to-action elements but were not connected to functional destinations.`,
+
+      `Built with React and Tailwind CSS, this project marked my transition from vanilla JavaScript to component-based frontend development. It introduced me to JSX, reusable components, props, state management, and React hooks while giving me practical experience building responsive interfaces and interactive user experiences.`,
+    ],
+
+    case_study: [
+      `Developed the original Grow In Tech website to introduce the organization, its training programs, and technology-related services.`,
+
+      `Built three pages: Home, About Us, and Contact Us, with additional navigation links for other sections of the website.`,
+
+      `Implemented interactive FAQ functionality, responsive navigation, and a contact form integrated with WhatsApp.`,
+
+      `Served as my introduction to React and Tailwind CSS, providing practical experience with component-based development and modern frontend workflows.`,
+    ],
+
+    challenges: [
+      "Transitioning from vanilla JavaScript to React's component-based approach. Concepts such as JSX, components, props, state, and destructuring initially felt unnecessarily complicated compared to directly manipulating the DOM with vanilla JavaScript.",
+
+      "Understanding React's state management and hooks. Learning how state changes trigger interface updates required a different way of thinking about how interactive applications should work.",
+
+      "Learning to structure applications using reusable components. Breaking the homepage into smaller, independent sections rather than building everything in a single component was an important shift in my development approach.",
+
+      "Implementing interactive features such as the FAQ accordion and responsive navigation using React. These features helped me gain a better understanding of component state, event handling, and reusable UI logic.",
+
+      "Adapting to Tailwind CSS and its utility-first styling approach. Although relatively easier to grasp than React, building responsive layouts with utility classes still required some adjustment.",
+    ],
+
+    other_imgs: [
+      "/assets/Img/grow_in_tech/grow_in_tech_1.png",
+      "/assets/Img/grow_in_tech/grow_in_tech_2.png",
+      "/assets/Img/grow_in_tech/grow_in_tech_3.png",
+      "/assets/Img/grow_in_tech/grow_in_tech_4.png",
+    ],
+
     stack: [
       { id: 0, name: "Next.Js", icon: "SiNextdotjs", status: false },
       { id: 1, name: "TypeScript", icon: "SiTypescript", status: false },
@@ -105,11 +140,39 @@ export const projects: ProjectProp[] = [
     href: "https://campaign-grid.netlify.app/",
     Img: "/assets/Img/CGpic.png",
     live_demo: true,
-    body: "A landing page for managing outreach campaigns",
-    description: [""],
-    case_study: [""],
-    challenges: [""],
-    other_imgs: [""],
+
+    body: "A React-based landing page refined from an existing template through custom animations, visual improvements, and interactive UI enhancements.",
+
+    description: [
+      `Campaign Grid is a single-page website developed by customizing an existing React template. The initial template had a generic, AI-generated visual appearance, and the objective was to improve its overall presentation by making the interface feel more natural, polished, and intentionally designed.`,
+
+      `My contributions focused primarily on visual refinement and interactive enhancements. These included introducing a JavaScript-powered typewriter animation to the hero section's main heading, converting the navigation header into a floating header, adding slide-in animations across the page, and implementing an infinite horizontal scrolling animation for the testimonials section.`,
+
+      `Built with React and Tailwind CSS, Campaign Grid provided an opportunity to work within an existing React codebase rather than starting an application from scratch. It gave me practical experience understanding and modifying an existing implementation, introducing custom UI behaviour, and improving the overall presentation of a frontend project.`,
+    ],
+
+    case_study: [
+      `Worked with an existing React template to improve its generic, AI-generated visual appearance.`,
+
+      `Introduced a JavaScript-powered typewriter animation to the hero section's main heading.`,
+
+      `Redesigned the navigation header into a floating header and implemented slide-in animations across the page.`,
+
+      `Added an infinite horizontal scrolling animation to the testimonials section to create a more engaging presentation.`,
+
+      `Gained practical experience modifying an existing React codebase while continuing to develop my understanding of the framework.`,
+    ],
+
+    challenges: [
+      "Working with an unfamiliar React codebase while still learning the framework. Understanding the existing component structure and knowing where to make changes without disrupting the implementation required additional effort.",
+
+      "Implementing custom animations within an existing interface. Adding the typewriter effect, slide-in animations, and continuous testimonial scrolling required experimenting with JavaScript and understanding how the animations would interact with the existing UI.",
+
+      "Improving the visual presentation without rebuilding the entire template. The challenge was to make meaningful design changes while working within the structure and limitations of an existing implementation.",
+    ],
+
+    other_imgs: ["/assets/Img/CGpic.png"],
+
     stack: [
       { id: 0, name: "Next.Js", icon: "SiNextdotjs", status: false },
       { id: 1, name: "TypeScript", icon: "SiTypescript", status: false },

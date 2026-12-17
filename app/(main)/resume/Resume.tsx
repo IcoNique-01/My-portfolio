@@ -105,28 +105,69 @@ const Resume = () => {
       body: [
         {
           id: 0,
-          item: "Designed, developed, and launched the company's first official website, establishing its online presence",
+          item: "Designed, developed, and launched the company's first official website, establishing its online presence.",
         },
         {
           id: 1,
-          item: "Evaluate new project ideas by assessing their technical feasibility, resource requirement, and overall business value before development.",
+          item: `Lead the development of the company's Learning Management System (LMS), building a full-stack application using
+Next.js, TypeScript, Tailwind CSS, Laravel, and MySQL`,
         },
         {
           id: 2,
-          item: "Translate complex technical concepts into clear, practical plans, helping team members understand project objectives, scope, and implementation strategies.",
+          item: `Develop application features, integrate REST APIs, and implement authentication and role-based access control for
+administrative, student, and tutor functionalities.`,
         },
         {
           id: 3,
-          item: "Serve as the primary technical advisor for software-related client inquiries, reviewing project requirements and recommending appropriate technical solution.",
+          item: "Evaluate project ideas by assessing technical feasibility, resource requirements, and business value before development",
         },
         {
           id: 4,
-          item: "Collaborate with the team to define project architecture, development workflows, and technology choices that align with business goals",
+          item: `Translate technical concepts into practical implementation plans, helping team members understand project objectives
+and development strategies.`,
+        },
+        {
+          id: 5,
+          item: `Serve as primary technical advisor for software-related client inquiries, reviewing requirements and recommending
+solutions`,
+        },
+        {
+          id: 6,
+          item: `Define application architecture, development workflows, and technology choices in collaboration with the team, ensuring
+alignment with business goals.`,
         },
       ],
     },
     {
       id: 1,
+      name: "Azari Select",
+      year: "2026",
+      position: "Product Tester",
+      body: [
+        {
+          id: 0,
+          item: "Performed functional testing of web and mobile applications, evaluating features against expected behaviour and identifying issues.",
+        },
+        {
+          id: 1,
+          item: "Executed predefined test cases to verify application functionality, consistency, and reliability across supported platforms.",
+        },
+        {
+          id: 2,
+          item: "Identified and documented bugs, functional inconsistencies, and usability issues discovered during testing.",
+        },
+        {
+          id: 3,
+          item: "Retested application features after fixes to verify that reported issues had been resolved successfully.",
+        },
+        {
+          id: 4,
+          item: "Provided feedback on application usability and functionality to support improvements to the overall user experience.",
+        },
+      ],
+    },
+    {
+      id: 2,
       name: "DHL Service Outlet",
       year: "2021 - 2022",
       position: "Logistics Assistant",
