@@ -9,6 +9,7 @@ import {
   SiTypescript,
   SiNextdotjs,
   SiMysql,
+  SiLaravel,
 } from "react-icons/si";
 
 const fullIcon: Record<string, React.ComponentType<any>> = {
@@ -21,6 +22,7 @@ const fullIcon: Record<string, React.ComponentType<any>> = {
   FaJs,
   FaCss3Alt,
   FaHtml5,
+  SiLaravel,
 };
 
 interface PageProps {
