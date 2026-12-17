@@ -56,7 +56,7 @@ const DynamicPage = async ({ params }: PageProps) => {
             <ArrowLeft className="w-4 h-4" /> Go Back
           </Link>
         </div>
-        <span className="text-sm italic text-neutral-400">{project.body}</span>
+        <span className="text-sm italic text-neutral-400 dark:text-neutral-200/80">{project.body}</span>
         <div className="flex flex-col sm:flex-row gap-1.5 h-full items-start sm:items-center">
           <span className="text-neutral-500 dark:text-neutral-200/80 text-sm text-nowrap">
             Stacks used:
