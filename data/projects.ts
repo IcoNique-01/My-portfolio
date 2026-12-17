@@ -5,6 +5,12 @@ export interface StackProp {
   status: boolean;
 }
 
+export interface technicalProp {
+  id: number;
+  title: string;
+  description: string;
+}
+
 export interface ProjectProp {
   id: number;
   name: string;
@@ -15,6 +21,8 @@ export interface ProjectProp {
   live_demo: boolean;
   description: string[];
   case_study: string[];
+  technical_opp: boolean;
+  technical: technicalProp[];
   challenges: string[];
   other_imgs: string[];
   stack: StackProp[];
@@ -22,12 +30,12 @@ export interface ProjectProp {
 
 export const projects: ProjectProp[] = [
   {
-    id: 4,
-    name: "ApexLog Operation Hub",
-    slug: "apexlog-operation-hub",
+    id: 5,
+    name: "GIT Learning Management System",
+    slug: "grow-in-tech-lms",
     href: "https://transaction-logging-app.netlify.app/auth",
     Img: "/assets/Img/TLADC.png",
-    live_demo: true,
+    live_demo: false,
     body: "A web-based transaction logging application developed to digitize courier and document service records, replacing conventional paper-based record keeping with a centralized database-driven system.",
     description: [
       `ApexLog Operation Hub is a web-based transaction logging application developed as an academic project to digitize courier and document service records. It provides a centralized alternative to traditional paper-based record keeping, allowing staff to record transactions electronically and store them in a MySQL database.`,
@@ -45,6 +53,77 @@ export const projects: ProjectProp[] = [
 
       `The project strengthened my understanding of frontend-backend communication, database operations, and full-stack development.`,
     ],
+    technical_opp: true,
+    technical: [
+      {
+        id: 0,
+        title: "Access and Refresh Token Management",
+        description:
+          "Implementing access and refresh token authentication was one of the most difficult parts of the project, taking approximately three weeks. The biggest challenge was deciding how to securely store and access the tokens, particularly the access token. Conflicting recommendations around storing tokens in cookies and local storage made the implementation difficult. I eventually established a token management approach that allowed the access token to be accessed across components through React's createContext and useContext hooks, while managing the refresh token separately.",
+      },
+      {
+        id: 1,
+        title: "Server-Side Route Protection with Next.js Proxy",
+        description:
+          "Preventing unauthenticated users from accessing protected dashboards was initially challenging. My first approach relied on useEffect to check for a token in local storage after the dashboard mounted, displaying a full-screen loading indicator while authentication was being checked. However, this only blocked the interface visually and sometimes allowed the dashboard to briefly appear before the check completed. Moving authentication storage to cookies introduced another challenge because client components could not directly access HTTP-only cookies. I eventually moved route protection into Next.js proxy.ts, allowing authentication and role checks to happen before protected dashboard pages were rendered. This also ensured authenticated users could only access dashboards permitted by their roles.",
+      },
+      {
+        id: 2,
+        title: "Frontend API Communication and Route Security",
+        description:
+          "I initially had frontend components communicate directly with the Laravel backend. As the application grew, I moved towards using Next.js API route handlers (/api/.../route.ts) as an intermediary. This allowed backend communication to happen through the Next.js server rather than exposing direct backend requests within client components. During this transition, I also moved from the native fetch() API to Axios for handling HTTP requests and API communication.",
+      },
+      {
+        id: 3,
+        title: "Laravel Backend Architecture and Security",
+        description:
+          "Working with Laravel's Eloquent relationships required understanding how to model and retrieve related data across users, courses, modules, and assignments. Enforcing role-based access control at the backend level was another challenge, as frontend restrictions alone were insufficient to protect sensitive operations and resources. I also implemented rate limiting to restrict excessive requests to sensitive endpoints, strengthening the backend's security.",
+      },
+    ],
+    challenges: [],
+    other_imgs: [
+      "/assets/Img/apexlog/apexlog_img_1.png",
+      "/assets/Img/apexlog/apexlog_img_2.png",
+      "/assets/Img/apexlog/apexlog_img_3.png",
+      "/assets/Img/apexlog/apexlog_img_4.png",
+    ],
+    stack: [
+      { id: 0, name: "Next.Js", icon: "SiNextdotjs", status: true },
+      { id: 1, name: "TypeScript", icon: "SiTypescript", status: true },
+      { id: 2, name: "React", icon: "FaReact", status: false },
+      { id: 3, name: "Tailwind CSS", icon: "SiTailwindcss", status: true },
+      { id: 4, name: "PHP", icon: "FaPhp", status: true },
+      { id: 5, name: "MySQL", icon: "SiMysql", status: true },
+      { id: 6, name: "JavaScript", icon: "FaJs", status: false },
+      { id: 7, name: "CSS3", icon: "FaCss3Alt", status: false },
+      { id: 8, name: "HTML5", icon: "FaHtml5", status: false },
+    ],
+  },
+  {
+    id: 4,
+    name: "ApexLog Operation Hub",
+    slug: "apexlog-operation-hub",
+    href: "https://transaction-logging-app.netlify.app/auth",
+    Img: "/assets/Img/TLADC.png",
+    live_demo: true,
+    body: "A role-based Learning Management System built with Next.js, TypeScript, and Laravel to manage students, tutors, courses, modules, assignments, and educational activities within Grow In Tech.",
+    description: [
+      `The Grow In Tech LMS is a full-stack educational platform developed to centralise the management of learning activities within the organisation. It provides separate dashboards for administrators, tutors, and students, with role-based access control governing the features and resources available to each user.`,
+
+      `Tutors can manage modules within their assigned courses, create assignments, and associate them with specific modules. Students are assigned one active module at a time by their tutors and can access assignments associated with that module. Students can also submit their work through external links, preferably GitHub repositories. The platform includes student permission slip requests and an administrative audit log that records activities across all three user roles, including authentication, assignment activities, module management, and profile updates.`,
+
+      `The application uses a Next.js and TypeScript frontend connected to a Laravel REST API, with MySQL for data persistence and Laravel Sanctum for authentication. Development is ongoing, with assignment review and grading, permission slip approval, and actual student progress tracking still being worked on. The platform is currently undergoing internal development and testing.`,
+    ],
+    case_study: [
+      `- Developed a full-stack Learning Management System for Grow In Tech, bringing student, tutor, and administrative activities into one platform.`,
+      `Designed separate dashboards and role-based permissions for administrators, tutors, and students.`,
+      `Implemented tutor-managed course modules, module-based assignment creation, and manually controlled student module progression.`,
+      `Built assignment submission functionality that allows students to submit external project links, particularly GitHub repositories.`,
+      `Implemented an administrative audit logging system that tracks activities across all three user roles while excluding GET requests.`,
+      `Developed a headless architecture using Next.js and TypeScript for the frontend and Laravel REST APIs for backend services, with MySQL and Laravel Sanctum.`,
+    ],
+    technical_opp: false,
+    technical: [],
     challenges: [
       "Learning Next.js and TypeScript while applying them to a complete application. This required understanding the framework's conventions and adapting to a more structured approach to frontend development.",
 
@@ -101,7 +180,8 @@ export const projects: ProjectProp[] = [
 
       `Served as my introduction to React and Tailwind CSS, providing practical experience with component-based development and modern frontend workflows.`,
     ],
-
+    technical_opp: false,
+    technical: [],
     challenges: [
       "Transitioning from vanilla JavaScript to React's component-based approach. Concepts such as JSX, components, props, state, and destructuring initially felt unnecessarily complicated compared to directly manipulating the DOM with vanilla JavaScript.",
 
@@ -162,7 +242,8 @@ export const projects: ProjectProp[] = [
 
       `Gained practical experience modifying an existing React codebase while continuing to develop my understanding of the framework.`,
     ],
-
+    technical_opp: false,
+    technical: [],
     challenges: [
       "Working with an unfamiliar React codebase while still learning the framework. Understanding the existing component structure and knowing where to make changes without disrupting the implementation required additional effort.",
 
@@ -192,11 +273,30 @@ export const projects: ProjectProp[] = [
     href: "https://hopehorizongit.netlify.app/",
     Img: "/assets/Img/Safestepspic.png",
     live_demo: false,
-    body: "An outreach platform delivering community welfare resources and initiative tracking.",
-    description: [""],
-    case_study: [""],
-    challenges: [""],
-    other_imgs: [""],
+    body: "A two-page website built with HTML, CSS, and vanilla JavaScript for Hope Horizon, an initiative focused on helping children overcome challenges, access support, and discover opportunities to develop practical skills.",
+    description: [
+      "Hope Horizon is a concept website for a child-focused outreach initiative. Its content introduces the initiative's goal of providing children with a safe space to speak up about challenges, seek guidance, and access opportunities for personal and skill development.",
+      "The project consists of a homepage and a transparency report page. The homepage presents the initiative, donation information, and links to opportunities and project transparency. The report page was a static page without functional reporting features.",
+      "Built with HTML, CSS, and vanilla JavaScript, the project was an opportunity to practise frontend development without relying on a framework, strengthening my understanding of core web technologies.",
+    ],
+    case_study: [
+      "Built a two-page concept website for Hope Horizon, an initiative focused on children's welfare, guidance, and skill development.",
+      "Created a homepage to introduce the initiative and communicate its goals, opportunities, and donation information.",
+      "Developed a separate transparency report page to present the initiative's financial and project information.",
+      "Used mock data for donation figures, project progress, and other displayed statistics since the project had no backend integration.",
+      "Used the project to further practise building multi-page interfaces with HTML, CSS, and vanilla JavaScript.",
+    ],
+    technical_opp: true,
+    technical: [],
+    challenges: [
+      "The project involved relatively few technical challenges because I was already comfortable working with HTML, CSS, and vanilla JavaScript.",
+      "Most of the work focused on structuring the content and presenting the initiative's information clearly across two pages.",
+      "The project was primarily frontend-focused, so features such as donations, reporting, and data management were not connected to functional backend services.",
+    ],
+    other_imgs: [
+      "/assets/Img/Safestepspic.png",
+      "/assets/Img/hope_horizon/hope_horizon_1.png",
+    ],
     stack: [
       { id: 0, name: "Next.Js", icon: "SiNextdotjs", status: false },
       { id: 1, name: "TypeScript", icon: "SiTypescript", status: false },
@@ -216,11 +316,27 @@ export const projects: ProjectProp[] = [
     href: "https://cosmeticskincare.netlify.app/",
     Img: "/assets/Img/Cosmeticpic.png",
     live_demo: false,
-    body: "A responsive e-commerce landing page crafted for a luxury beauty brand.",
-    description: [""],
-    case_study: [""],
-    challenges: [""],
-    other_imgs: [""],
+    body: "A simple product showcase website built for a beauty and skincare business, featuring four cream products and a custom English-to-Korean language toggle.",
+    description: [
+      "Universe Cosmetic and Beauty Skincare is a product showcase website developed as my first website for a client. It was designed to introduce the business and display four skincare cream products.",
+      `The website features a simple product listing interface and a language toggle that switches the displayed content between English and Korean. The Korean translations were manually provided and integrated using JavaScript, without relying on an external translation service.`,
+      "Built with HTML, CSS, and vanilla JavaScript, the project gave me my first experience developing a website for someone else and translating a client's needs into a working frontend interface.",
+    ],
+    case_study: [
+      "Developed my first client website for Universe Cosmetic and Beauty Skincare.",
+      "Created a product showcase featuring four skincare cream products.",
+      "Implemented an English-to-Korean language toggle using JavaScript and manually supplied translations.",
+      "Focused on presenting the client's products through a simple, accessible interface.",
+      "Gained my first practical experience translating a client's requirements into a website.",
+    ],
+    technical_opp: false,
+    technical: [],
+    challenges: [
+      "Implementing the language toggle was the main technical challenge, particularly ensuring that the displayed English content switched correctly to its corresponding Korean translations.",
+      "Managing manually supplied translations and connecting them to the appropriate interface elements using JavaScript.",
+      "Ensuring the language-switching interaction worked consistently across the website's displayed content.",
+    ],
+    other_imgs: [],
     stack: [
       { id: 0, name: "Next.Js", icon: "SiNextdotjs", status: false },
       { id: 1, name: "TypeScript", icon: "SiTypescript", status: false },
