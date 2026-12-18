@@ -29,81 +29,56 @@ export interface ProjectProp {
 }
 
 export const projects: ProjectProp[] = [
-  // {
-  //   id: 6,
-  //   name: "GIT Learning Management System",
-  //   slug: "grow-in-tech-lms",
-  //   href: "",
-  //   Img: "/assets/Img/git_lms/git_lms_00.png",
-  //   live_demo: false,
-  //   body: "A web-based transaction logging application developed to digitize courier and document service records, replacing conventional paper-based record keeping with a centralized database-driven system.",
-  //   description: [
-  //     `ApexLog Operation Hub is a web-based transaction logging application developed as an academic project to digitize courier and document service records. It provides a centralized alternative to traditional paper-based record keeping, allowing staff to record transactions electronically and store them in a MySQL database.`,
+  {
+    id: 6,
+    name: "Enterprise Resource Planning (ERP) Dashboard",
+    slug: "erp-dashboard",
+    href: "",
+    Img: "/assets/Img/git_lms/git_lms_00.png",
+    live_demo: false,
+    body: "A web-based transaction logging application developed to digitize courier and document service records, replacing conventional paper-based record keeping with a centralized database-driven system.",
+    description: [
+      `ApexLog Operation Hub is a web-based transaction logging application developed as an academic project to digitize courier and document service records. It provides a centralized alternative to traditional paper-based record keeping, allowing staff to record transactions electronically and store them in a MySQL database.`,
 
-  //     `The application supports basic transaction management, including creating, viewing, searching, and filtering records. It was built with Next.js, TypeScript, and Tailwind CSS on the frontend, with PHP handling backend operations and MySQL providing persistent data storage. It uses a single-tenant dashboard and does not support record deletion or advanced administrative features.`,
+      `The application supports basic transaction management, including creating, viewing, searching, and filtering records. It was built with Next.js, TypeScript, and Tailwind CSS on the frontend, with PHP handling backend operations and MySQL providing persistent data storage. It uses a single-tenant dashboard and does not support record deletion or advanced administrative features.`,
 
-  //     `This project introduced me to full-stack development and gave me practical experience combining frontend technologies with backend logic and relational database management. It also strengthened my understanding of API communication and how to translate everyday business problems into functional software solutions.`,
-  //   ],
-  //   case_study: [
-  //     `Developed ApexLog to replace paper-based courier and document transaction records with a simple digital record-keeping system.`,
+      `This project introduced me to full-stack development and gave me practical experience combining frontend technologies with backend logic and relational database management. It also strengthened my understanding of API communication and how to translate everyday business problems into functional software solutions.`,
+    ],
+    case_study: [
+      `Developed ApexLog to replace paper-based courier and document transaction records with a simple digital record-keeping system.`,
 
-  //     `Focused on essential CRUD operations, allowing staff to create, view, search, and filter transaction records.`,
+      `Focused on essential CRUD operations, allowing staff to create, view, search, and filter transaction records.`,
 
-  //     `Built as an academic project, it introduced me to combining Next.js, TypeScript, PHP, and MySQL in one application.`,
+      `Built as an academic project, it introduced me to combining Next.js, TypeScript, PHP, and MySQL in one application.`,
 
-  //     `The project strengthened my understanding of frontend-backend communication, database operations, and full-stack development.`,
-  //   ],
-  //   technical_opp: true,
-  //   technical: [
-  //     {
-  //       id: 0,
-  //       title: "Access and Refresh Token Management",
-  //       description:
-  //         "Implementing access and refresh token authentication was one of the most difficult parts of the project, taking approximately three weeks. The biggest challenge was deciding how to securely store and access the tokens, particularly the access token. Conflicting recommendations around storing tokens in cookies and local storage made the implementation difficult. I eventually established a token management approach that allowed the access token to be accessed across components through React's createContext and useContext hooks, while managing the refresh token separately.",
-  //     },
-  //     {
-  //       id: 1,
-  //       title: "Server-Side Route Protection with Next.js Proxy",
-  //       description:
-  //         "Preventing unauthenticated users from accessing protected dashboards was initially challenging. My first approach relied on useEffect to check for a token in local storage after the dashboard mounted, displaying a full-screen loading indicator while authentication was being checked. However, this only blocked the interface visually and sometimes allowed the dashboard to briefly appear before the check completed. Moving authentication storage to cookies introduced another challenge because client components could not directly access HTTP-only cookies. I eventually moved route protection into Next.js proxy.ts, allowing authentication and role checks to happen before protected dashboard pages were rendered. This also ensured authenticated users could only access dashboards permitted by their roles.",
-  //     },
-  //     {
-  //       id: 2,
-  //       title: "Frontend API Communication and Route Security",
-  //       description:
-  //         "I initially had frontend components communicate directly with the Laravel backend. As the application grew, I moved towards using Next.js API route handlers (/api/.../route.ts) as an intermediary. This allowed backend communication to happen through the Next.js server rather than exposing direct backend requests within client components. During this transition, I also moved from the native fetch() API to Axios for handling HTTP requests and API communication.",
-  //     },
-  //     {
-  //       id: 3,
-  //       title: "Laravel Backend Architecture and Security",
-  //       description:
-  //         "Working with Laravel's Eloquent relationships required understanding how to model and retrieve related data across users, courses, modules, and assignments. Enforcing role-based access control at the backend level was another challenge, as frontend restrictions alone were insufficient to protect sensitive operations and resources. I also implemented rate limiting to restrict excessive requests to sensitive endpoints, strengthening the backend's security.",
-  //     },
-  //   ],
-  //   challenges: [],
-  //   other_imgs: [
-  //     "/assets/Img/git_lms/git_lms_00.png",
-  //     "/assets/Img/git_lms/git_lms_01.png",
-  //     "/assets/Img/git_lms/git_lms_02.png",
-  //     "/assets/Img/git_lms/git_lms_03.png",
-  //     "/assets/Img/git_lms/git_lms_04.png",
-  //     "/assets/Img/git_lms/git_lms_05.png",
-  //     "/assets/Img/git_lms/git_lms_06.png",
-  //     "/assets/Img/git_lms/git_lms_07.png",
-  //   ],
-  //   stack: [
-  //     { id: 0, name: "Next.Js", icon: "SiNextdotjs", status: true },
-  //     { id: 1, name: "TypeScript", icon: "SiTypescript", status: true },
-  //     { id: 2, name: "React", icon: "FaReact", status: false },
-  //     { id: 3, name: "Tailwind CSS", icon: "SiTailwindcss", status: true },
-  //     { id: 4, name: "PHP", icon: "FaPhp", status: false },
-  //     { id: 5, name: "MySQL", icon: "SiMysql", status: true },
-  //     { id: 6, name: "JavaScript", icon: "FaJs", status: false },
-  //     { id: 7, name: "CSS3", icon: "FaCss3Alt", status: false },
-  //     { id: 8, name: "HTML5", icon: "FaHtml5", status: false },
-  //     { id: 9, name: "Laravel", icon: "SiLaravel", status: true },
-  //   ],
-  // },
+      `The project strengthened my understanding of frontend-backend communication, database operations, and full-stack development.`,
+    ],
+    technical_opp: false,
+    technical: [],
+    challenges: [],
+    other_imgs: [
+      "/assets/Img/git_lms/git_lms_00.png",
+      "/assets/Img/git_lms/git_lms_01.png",
+      "/assets/Img/git_lms/git_lms_02.png",
+      "/assets/Img/git_lms/git_lms_03.png",
+      "/assets/Img/git_lms/git_lms_04.png",
+      "/assets/Img/git_lms/git_lms_05.png",
+      "/assets/Img/git_lms/git_lms_06.png",
+      "/assets/Img/git_lms/git_lms_07.png",
+    ],
+    stack: [
+      { id: 0, name: "Next.Js", icon: "SiNextdotjs", status: true },
+      { id: 1, name: "TypeScript", icon: "SiTypescript", status: true },
+      { id: 2, name: "React", icon: "FaReact", status: false },
+      { id: 3, name: "Tailwind CSS", icon: "SiTailwindcss", status: true },
+      { id: 4, name: "PHP", icon: "FaPhp", status: false },
+      { id: 5, name: "MySQL", icon: "SiMysql", status: true },
+      { id: 6, name: "JavaScript", icon: "FaJs", status: false },
+      { id: 7, name: "CSS3", icon: "FaCss3Alt", status: false },
+      { id: 8, name: "HTML5", icon: "FaHtml5", status: false },
+      { id: 9, name: "Laravel", icon: "SiLaravel", status: true },
+    ],
+  },
   {
     id: 5,
     name: "GIT Learning Management System",
